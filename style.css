@@ -1,0 +1,102 @@
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+ 
+html, body {
+   height: 100%;
+   width:100%
+}
+body{
+    background: linear-gradient(rgb(76, 52, 144), rgb(9, 137, 131))
+}
+.search{
+    height: 15vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+form #city{
+    height: 8vh;
+    width: 80vw;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    padding: 5px;
+    padding-left: 30px;
+}
+
+form button{
+    height: 8vh;
+    width: 10vw;
+    background-color: white;
+    min-width: 8vh;
+    max-width: 8vh;
+    border-radius: 50%;
+}
+.main-cont{
+    height: 85vh;
+    width: 100vw;
+}
+
+.img-cont{
+    height: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.img-cont img{
+    max-width: 450px;
+}
+.main-cont img{
+    max-height: auto;
+    min-width: 200px;
+    width: 50%;
+}
+.text-cont{
+    height: 50%;
+    width: 100%;
+    /* background: #000; */
+}
+.top-text{
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.top-text h1{
+    font-family: sans-serif;
+    color: white;
+}
+
+.lower-text{
+    height: 80%;
+    width: 100%;
+    display: flex;
+    padding: 3vw;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+}
+
+.lower-text div h1{
+    font-family: sans-serif;
+    color: white;
+    font-size: 1.5rem;
+}
+
+@media only screen and (min-width: 600px) {
+     .top-text{
+        /* margin-top: 5vh; */
+        position: absolute;
+        top: 7vh;
+     }
+     .text-cont{
+        position: relative;
+     }
+}

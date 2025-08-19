@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Application</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+    <div class="search">
+        <form action="">
+        <input type="text" placeholder="Search A City to get Weather" name="city" id="city">
+        <button class="btn"><i class="ri-search-line"></i></button>
+    </form>
+</div>
+    <div class="main-cont">
+        <div class="img-cont">
+            <img src="./vecteezy_3d-weather-icon-day_24825180.png" alt="img">
+        </div>
+        <div class="text-cont">
+            <div class="top-text">
+                <h1 class="temp">--</h1>
+                <h1 class="cityName"></h1>
+            </div>
+            <div class="lower-text">
+                <div><h1><i class="ri-water-percent-fill"></i> <span class="humid">--</span><br> <span style="font-size: 1rem; color: rgb(189, 187, 187);">Humidity</span></h1></div>
+                <div><h1><i class="ri-windy-line"></i> <span class="wind">-- kmp/h</span> <br> <span style="font-size: 1rem; color: rgb(189, 187, 187);">Wind Speed</span></h1></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
